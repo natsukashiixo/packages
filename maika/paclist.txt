@@ -83,6 +83,7 @@ hypridle
 hyprland
 hyprlock
 hyprpaper
+hyprpolkitagent
 inetutils
 inter-font
 iperf3

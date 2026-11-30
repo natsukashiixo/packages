@@ -84,6 +84,7 @@ hyprland
 hyprlock
 hyprpaper
 hyprpolkitagent
+hyprtv-pacmanager
 inetutils
 inter-font
 iperf3

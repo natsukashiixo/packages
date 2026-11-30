@@ -2,7 +2,6 @@ antimicrox-git
 atlauncher-bin
 bzmenu
 chromium-widevine
-hyprtv-pacmanager
 iwmenu
 jack
 jellium-desktop-bin

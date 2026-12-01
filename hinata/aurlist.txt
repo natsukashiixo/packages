@@ -31,6 +31,8 @@ heynote
 hyprshot-git
 ironbar-git
 iwmenu
+leaf-markdown-viewer-bin
+leaf-markdown-viewer-bin-debug
 lib32-sdl2-compat
 lib32-sdl2-compat-debug
 libcava
@@ -63,3 +65,4 @@ ubridge-debug
 vpcs
 vpcs-debug
 wl-gammarelay
+xdg-ninja

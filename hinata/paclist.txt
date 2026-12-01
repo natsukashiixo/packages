@@ -54,10 +54,12 @@ docker-compose
 dosbox
 dosfstools
 dotnet-sdk
+dotnet-sdk-8.0
 dunst
 dux-shell
 easyeffects
 efibootmgr
+etckeeper
 ethtool
 evtest
 exfat-utils
@@ -77,6 +79,7 @@ ghostty
 gimp
 git
 glances
+glow
 gnome-multi-writer
 gnome-themes-extra
 go
@@ -240,6 +243,7 @@ thunar-archive-plugin
 tigervnc
 traceroute
 transmission-qt
+trash-cli
 tree
 ttf-0xproto-nerd
 ttf-3270-nerd

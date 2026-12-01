@@ -84,7 +84,13 @@ hyprland
 hyprlock
 hyprpaper
 hyprpolkitagent
+hyprtv-controller-daemon
+hyprtv-hub
+hyprtv-launcher
+hyprtv-music
+hyprtv-osk
 hyprtv-pacmanager
+hyprtv-roller
 inetutils
 inter-font
 iperf3
@@ -221,6 +227,7 @@ ttf-daddytime-mono-nerd
 ttf-dejavu
 ttf-dejavu-nerd
 ttf-envycoder-nerd
+ttf-explex
 ttf-firacode-nerd
 ttf-go-nerd
 ttf-gohu-nerd

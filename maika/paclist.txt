@@ -94,7 +94,6 @@ hyprtv-roller
 inetutils
 inter-font
 iperf3
-iwd
 jfsutils
 kernel-modules-hook
 kitty
@@ -187,7 +186,6 @@ rebuild-detector
 reflector
 retroarch
 ripgrep
-rofi
 rsync
 s-nail
 sddm
@@ -282,7 +280,6 @@ uwsm
 vim
 vlc-plugins-all
 vulkan-icd-loader
-waybar
 wev
 wget
 which

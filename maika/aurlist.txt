@@ -1,8 +1,6 @@
 antimicrox-git
 atlauncher-bin
-bzmenu
 chromium-widevine
-iwmenu
 jack
 jellium-desktop-bin
 litehtml0.9

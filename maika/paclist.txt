@@ -91,6 +91,7 @@ hyprtv-music
 hyprtv-osk
 hyprtv-pacmanager
 hyprtv-roller
+hyprtv-settings
 inetutils
 inter-font
 iperf3

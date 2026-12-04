@@ -33,6 +33,7 @@ cachyos-v4-mirrorlist
 calc
 calf
 cava
+chafa
 chromium
 cifs-utils
 cloc

@@ -176,6 +176,7 @@ nvtop
 nwg-look
 obs-studio
 obsidian
+ocaml
 openbsd-netcat
 opencode
 opencv

@@ -3,7 +3,6 @@ atlauncher-bin
 chromium-widevine
 jack
 jellium-desktop-bin
-litehtml0.9
 proton-ge-custom-bin
 protonhax
 rpcs3-git

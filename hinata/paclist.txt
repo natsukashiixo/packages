@@ -28,6 +28,7 @@ bun
 cachyos-gaming-meta
 cachyos-keyring
 cachyos-mirrorlist
+cachyos-rate-mirrors
 cachyos-v3-mirrorlist
 cachyos-v4-mirrorlist
 calc
@@ -223,6 +224,7 @@ qt5-wayland
 qt5ct
 qt6-wayland
 quickshell
+rate-mirrors
 retroarch
 ripgrep
 rofi

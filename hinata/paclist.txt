@@ -106,6 +106,7 @@ hyprpicker
 hyprpolkitagent
 hyprsunset
 imagemagick
+imv
 inetutils
 intel-media-driver
 intellij-idea-oss

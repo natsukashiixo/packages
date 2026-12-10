@@ -244,6 +244,8 @@ steam
 strace
 swappy
 terraform
+tesseract
+tesseract-data-eng
 thunar
 thunar-archive-plugin
 tigervnc

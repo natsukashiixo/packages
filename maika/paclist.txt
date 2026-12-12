@@ -87,6 +87,7 @@ hyprpaper
 hyprpolkitagent
 hyprtv-controller-daemon
 hyprtv-files
+hyprtv-googlefonts
 hyprtv-hub
 hyprtv-launcher
 hyprtv-music

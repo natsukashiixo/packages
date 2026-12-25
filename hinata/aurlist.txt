@@ -1,5 +1,6 @@
 adwaita-qt6-git
 amethyst-mod-manager
+amethyst-mod-manager-debug
 antimicrox-git
 app2unit
 atlauncher-bin
@@ -25,6 +26,7 @@ heynote
 hyprshot-git
 iwmenu
 leaf-markdown-viewer-bin
+leaf-markdown-viewer-bin-debug
 libcava
 mono-tools
 nordic-theme
@@ -34,20 +36,16 @@ proton-ge-custom-bin
 protonhax
 python-anitopy-git
 python-libloot
-python-libloot-debug
-rider
 rpcs3-git
 rusty-path-of-building
-screamingfrogseospider-jre
 sunshine-git
 syncthing-bin
+syncthing-bin-debug
 systester
 thorium-browser-bin
 trackma-git
 ttf-tahoma
 ubridge
-ubridge-debug
 vpcs
-vpcs-debug
 wl-gammarelay
 xdg-ninja

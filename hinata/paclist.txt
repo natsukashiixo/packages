@@ -109,7 +109,6 @@ imagemagick
 imv
 inetutils
 intel-media-driver
-intellij-idea-oss
 inter-font
 inxi
 iperf3
@@ -282,7 +281,6 @@ ttf-inconsolata-lgc-nerd
 ttf-inconsolata-nerd
 ttf-intone-nerd
 ttf-iosevka-nerd
-ttf-iosevkaterm-nerd
 ttf-jetbrains-mono-nerd
 ttf-lekton-nerd
 ttf-liberation-mono-nerd
